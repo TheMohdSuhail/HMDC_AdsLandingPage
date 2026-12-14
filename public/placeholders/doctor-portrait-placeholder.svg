@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" role="img" aria-label="Placeholder: upload the official portrait of Dr. Yunus Malik">
+  <rect width="400" height="480" fill="#E9E4D4"/>
+  <rect x="12" y="12" width="376" height="456" fill="none" stroke="#C6A66B" stroke-width="2" stroke-dasharray="8 8"/>
+  <circle cx="200" cy="180" r="70" fill="#CFC7B0"/>
+  <path d="M80 400c10-70 60-110 120-110s110 40 120 110" fill="#CFC7B0"/>
+  <text x="200" y="440" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#5D6B64">Placeholder · upload official portrait</text>
+</svg>

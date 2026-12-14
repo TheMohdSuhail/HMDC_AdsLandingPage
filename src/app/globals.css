@@ -1,0 +1,68 @@
+@import "@fontsource/poppins/400.css";
+@import "@fontsource/poppins/500.css";
+@import "@fontsource/poppins/600.css";
+@import "@fontsource/playfair-display/600.css";
+@import "@fontsource/playfair-display/700.css";
+@import "tailwindcss";
+
+/* Brand tokens — reusable everywhere via Tailwind (bg-forest, text-gold, …) or var(--…). */
+:root {
+  --hm-forest: #173d32;
+  --hm-primary: #245b45;
+  --hm-botanical: #6c9476;
+  --hm-cream: #f8f6ef;
+  --hm-white: #ffffff;
+  --hm-gold: #c6a66b;
+  --hm-whatsapp: #25d366;
+  --hm-ink: #1d2a25;
+  --hm-muted: #5d6b64;
+  --hm-line: #e4e0d3;
+}
+
+@theme inline {
+  --color-forest: var(--hm-forest);
+  --color-primary: var(--hm-primary);
+  --color-botanical: var(--hm-botanical);
+  --color-cream: var(--hm-cream);
+  --color-gold: var(--hm-gold);
+  --color-whatsapp: var(--hm-whatsapp);
+  --color-ink: var(--hm-ink);
+  --color-muted: var(--hm-muted);
+  --color-line: var(--hm-line);
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--hm-cream);
+  color: var(--hm-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--hm-gold);
+  outline-offset: 2px;
+}
+
+@keyframes hm-rise {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+.hm-rise { animation: hm-rise 0.6s ease-out both; }
+.hm-rise-delay { animation: hm-rise 0.6s 0.12s ease-out both; }
+
+@keyframes hm-pulse-ring {
+  0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.45); }
+  70% { box-shadow: 0 0 0 14px rgba(37, 211, 102, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+}
+.hm-cta-pulse { animation: hm-pulse-ring 2.4s ease-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .hm-rise, .hm-rise-delay, .hm-cta-pulse { animation: none; }
+}

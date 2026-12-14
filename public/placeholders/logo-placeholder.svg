@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" role="img" aria-label="Placeholder: upload the official Herbal Maza logo">
+  <rect x="1" y="1" width="238" height="62" rx="10" fill="#FFFFFF" stroke="#C6A66B" stroke-dasharray="5 5"/>
+  <path d="M34 44c0-14 8-24 20-26-2 12-8 22-20 26z" fill="#6C9476"/>
+  <text x="66" y="32" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#173D32">Herbal Maza</text>
+  <text x="66" y="48" font-family="Arial, sans-serif" font-size="10" fill="#5D6B64">logo placeholder</text>
+</svg>

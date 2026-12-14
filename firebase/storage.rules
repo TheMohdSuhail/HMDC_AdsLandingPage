@@ -1,0 +1,16 @@
+rules_version = '2';
+
+// Branding images are uploaded only by the server (Admin SDK, after admin
+// authorisation and file validation). Anyone may read them because they are
+// shown on the public landing page; nobody may write from the browser.
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /branding/{allPaths=**} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}
